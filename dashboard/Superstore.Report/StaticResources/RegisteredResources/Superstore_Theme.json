@@ -1,0 +1,26 @@
+{
+  "name": "Superstore Dashboard",
+  "dataColors": ["#3D9A6E", "#B8005F", "#007A7A", "#8FD0B0", "#E58AB8", "#66B2B2", "#555555", "#A6A6A6"],
+  "background": "#FFFFFF",
+  "foreground": "#333333",
+  "tableAccent": "#3D9A6E",
+  "textClasses": {
+    "title":   { "fontFace": "Segoe UI Semibold", "fontSize": 16, "color": "#333333" },
+    "label":   { "fontFace": "Segoe UI", "fontSize": 10, "color": "#333333" },
+    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 22, "color": "#333333" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [ { "show": true, "color": { "solid": { "color": "#F2F2F2" } }, "transparency": 0 } ],
+        "border": [ { "show": true, "color": { "solid": { "color": "#A6A6A6" } }, "radius": 30 } ],
+        "title": [ { "show": true, "fontColor": { "solid": { "color": "#333333" } }, "fontFamily": "Segoe UI Semibold", "fontSize": 16, "alignment": "center" } ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [ { "color": { "solid": { "color": "#F2F2F2" } }, "transparency": 0 } ]
+      }
+    }
+  }
+}
